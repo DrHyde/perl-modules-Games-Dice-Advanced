@@ -4,7 +4,7 @@ use strict;
 use warnings;
 use vars qw($VERSION);
 
-$VERSION = '1.2';
+$VERSION = '1.3';
 
 =head1 NAME
 
@@ -286,7 +286,7 @@ I welcome feedback about my code, including constructive criticism.
 
 =head1 AUTHOR, COPYRIGHT and LICENCE
 
-Copyright 2024 David Cantrell E<lt>F<david@cantrell.org.uk>E<gt>
+Copyright 2026 David Cantrell E<lt>F<david@cantrell.org.uk>E<gt>
 
 This software is free-as-in-speech software, and may be used,
 distributed, and modified under the terms of either the GNU
