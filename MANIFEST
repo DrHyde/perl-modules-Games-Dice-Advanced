@@ -1,5 +1,5 @@
 lib/Games/Dice/Advanced.pm
-t/all.t
+t/basics.t
 README
 MANIFEST
 Makefile.PL
